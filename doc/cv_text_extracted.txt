@@ -1,0 +1,92 @@
+--- PAGE 1 ---
+ASSAMOI Félix Jersohn
+Développeur Web Full-Stack et Spécialiste en Automatisation des Processus 
+(n8n)
+assamoifelixjersohn92@gmail.com (+225)0759692165 Abidjan, Côted'Ivoire 
+https://www.linkedin.com/in/felix-jersohn-assamoi https://github.com/Jersohn 
+https://jersohn.github.io/portfolio/index.html 
+Objectif professionnel
+Développeur Full-Stack avec 2 ans d'expérience, maîtrisant le développement d'applications web et 
+l'automatisation de processus métier. Compétent en n8n pour l'optimisation et la digitalisation des workflows. 
+Alliant développement (Laravel, React) et DevOps (CI/CD, Docker, AWS), je souhaite mettre mes compétences au 
+service de projets techniques en apportant rigueur et esprit d'équipe.
+Expériences Professionnelles
+Développeur fullstack, ODACE CONSULTING
+•Conception et implémentation d'un système de Gestion électronique de documents 
+(GED) intelligent et automatisé avec n8n.
+•Refonte complète du site web corporate: migration de WordPress vers le serveur 
+interne et développement de nouvelles fonctionnalités
+•Développement d'un système d'automatisation du recrutement avec n8n
+•Conception et développement d'une IHM dédiée avec React pour la gestion des 
+candidatures
+Développeur web & DevOps Junior, Perfect Software And Training
+•Conception et développement complet d'une application de gestion d'établissement 
+scolaire avec Laravel, de la base de données à l'interface utilisateur.
+•Intégration robuste d'API tierces pour étendre les fonctionnalités de l'application
+•Optimisation des performances de l'application, garantissant une expérience 
+utilisateur fluide et réactive.
+•Automatisation des processus de déploiement et mise enplace depipelines CI/CD avec 
+GitLab CI, réduisant les erreurs manuelles et accélérant les livraisons.
+•Gestion de l'infrastructure de développement et participation au déploiement sur des 
+environnements cloud (AWS).
+Développeur Web Freelance, BestVisuel
+•Conception et développement sur-mesure d'un site web dynamique pour une 
+entreprise spécialisée en modélisation 3D, mettant en valeur son portfolio de manière 
+moderne et professionnelle.
+•Développement front-end avancé avec WordPress et Elementor Pro pour créer des 
+mises en page entièrement personnalisées, interactives et adaptées aux besoins 
+spécifiques du client.
+•Optimisation et livraison d'un site visuellement captivant et fonctionnel, renforçant la 
+présence en ligne de l'entreprise.
+09/2025 – Present
+Côte d'Ivoire
+01/2024 – 06/2025
+Tunisie
+2022 – 2023
+Tunisie
+
+--- PAGE 2 ---
+Aptitudes et compétences
+Langages & Frameworks
+PHP, Laravel, JavaScript, React, Python, Bash
+Outils DevOps & Méthodologies
+Git, CI/CD(Jenkins, GitLab CI, GitHub Actions), Docker
+Systèmes d'exploitation
+Linux (Ubuntu, CentOS), WindowsServer
+Automatisation
+n8nBases de Données
+MySQL, POSTGRESQL
+Cloud & Infra
+AWS(EC2, S3, RDS), Virtualisation (VMware, VirtualBox)
+Langues
+Français (langue maternelle), Anglais (niveau B1.2)
+Aptitudes Personnelles:
+Souci du détail
+Très bon sens de l'organisation
+Polyvalence et dynamismeBon esprit d'équipe et de 
+collaboration
+Sens de la responsabilitéMinutieux et fiable
+Bonne capacité à travailler sous 
+pression dans des délais serrés
+Educations et Formations
+Formation en Développement Web (Niveau débutant à avancé), 
+Organisation Internationale de la Francophonie (OIF) - D-Click
+Formation Complète en DevOps et Cloud Ingénieur, Udemy
+Master 1 en Développement des systèmes d'information, 
+ECOLE POYTECHNIQUE MEDITERRANEENNE PRIVEE DE TUNIS
+Licence  Appliquée en Génie Informatique, 
+ECOLE POLYTECHNIQUE MEDITERRANEENNE PRIVEE DE TUNIS
+Développement des systèmes d'information
+Formation Certifiante en Développement Web, 
+CentreTechniquedel'Informatique et de Gestion
+Baccalauréat Scientifique, Collège IPES
+05/2025 – 11/2025
+11/2024 – 03/2025
+2024 – 2025
+TUNISIE
+2021 – 2024
+Tunisie
+2020 – 2021
+Tunisie
+2013
+Côted'Ivoire
