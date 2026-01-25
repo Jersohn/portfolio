@@ -1,23 +1,29 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio de Jersohn Assamoi — Développeur Web Full Stack. Projets, compétences et CV téléchargeable.">
-    <title>Mon Portfolio</title>
+    <meta name="description" content="Portfolio de Jersohn Assamoi — Développeur Web Full Stack & DevOps.">
+    <title>Jersohn Assamoi | Développeur Full Stack</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&family=SF+Mono&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
     <header>
         <nav>
-            <div class="logo">JERSOHN <span>ASSAMOI</span></div>
+            <div class="logo">JERSOHN<span class="highlight">.</span></div>
             <ul class="nav-links">
-                <li><a href="index.html">Accueil</a></li>
+                <li><a href="index.html" class="active">Accueil</a></li>
                 <li><a href="Pages/apropos.html">À propos</a></li>
                 <li><a href="Pages/projets.html">Projets</a></li>
-                <li><a href="Pages/contact.html">Contact</a></li>
                 <li><a href="Pages/cv.html">CV</a></li>
+                <li><a href="Pages/contact.html" class="btn">Contact</a></li>
             </ul>
             <div class="burger">
                 <div class="line1"></div>
@@ -30,185 +36,80 @@
     <main>
         <section class="hero">
             <div class="hero-content">
-                <h1>Bonjour, je suis <span class="name">Jersohn Assamoi</span></h1>
-                <p class="hero-role">Développeur Web Full‑Stack — création d'applications performantes, accessibles et maintenables.</p>
+                <span class="hero-greeting">Bonjour, je m'appelle</span>
+                <h1>Jersohn Assamoi.</h1>
+                <h2 class="hero-role">Je conçois des expériences web digitales.</h2>
+                <p class="hero-description">
+                    Développeur Web Full-Stack et passionné par l'automatisation. J'aide les entreprises à transformer
+                    leurs idées en solutions performantes, axées sur l'accessibilité et l'optimisation des processus.
+                </p>
 
                 <div class="hero-ctas">
-                    <a href="Pages/projets.html" class="btn">Voir mes projets</a>
-                    <a href="Pages/cv.html" class="btn btn-outline">Télécharger mon CV</a>
+                    <a href="Pages/projets.html" class="btn btn-filled">Voir mes projets</a>
+                    <a href="Pages/cv.html" class="btn">Mon CV</a>
                 </div>
-
-                <div class="hero-stats" aria-hidden="false">
-                    <div class="stat">
-                        <div class="stat-value" data-target="2">0</div>
-                        <div class="stat-label">ans d'expérience</div>
-                    </div>
-                    <div class="stat">
-                        <div class="stat-value" data-target="10">0</div>
-                        <div class="stat-label">projets</div>
-                    </div>
-                    <div class="stat">
-                        <div class="stat-value" data-target="5">0</div>
-                        <div class="stat-label">clients</div>
-                    </div>
-                </div>
-            </div>
-            <div class="hero-image">
-                <img src="image/image.jpeg" alt="Photo de Jersohn ou illustration web">
             </div>
         </section>
 
-        <section class="skills">
-            <h2>Mes Compétences</h2>
-            <div class="skills-container">
+        <section class="skills" id="skills">
+            <div class="section-title">
+                <h2>Compétences Techniques</h2>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Stack Backend & Langages -->
                 <div class="skills-category">
-                    <h3>Hard Skills</h3>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>HTML</span>
-                            <span>90%</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="--progress-width: 90%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>CSS</span>
-                            <span>85%</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="--progress-width: 85%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>JavaScript</span>
-                            <span>75%</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="--progress-width: 75%;"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>PHP</span>
-                            <span>80%</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="--progress-width: 80%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Python</span>
-                            <span>75%</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="--progress-width: 80%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Laravel</span>
-                            <span>80%</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="--progress-width: 80%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Django</span>
-                            <span>70%</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="--progress-width: 80%"></div>
-                        </div>
-                    </div>
+                    <h3>Langages & Frameworks</h3>
+                    <ul class="tech-list">
+                        <li class="tech-item">PHP / Laravel</li>
+                        <li class="tech-item">JavaScript (ES6+)</li>
+                        <li class="tech-item">React.js</li>
+                        <li class="tech-item">Python</li>
+                        <li class="tech-item">Bash Scripting</li>
+                    </ul>
                 </div>
-        
+
+                <!-- DevOps & Cloud -->
+                <div class="skills-category">
+                    <h3>DevOps & Cloud</h3>
+                    <ul class="tech-list">
+                        <li class="tech-item">Docker</li>
+                        <li class="tech-item">CI/CD (GitLab, GitHub Actions, Jenkins)</li>
+                        <li class="tech-item">AWS (EC2, S3, RDS)</li>
+                        <li class="tech-item">Linux (Ubuntu, CentOS)</li>
+                        <li class="tech-item">Git</li>
+                    </ul>
+                </div>
+
+                <!-- Data & Automation -->
+                <div class="skills-category">
+                    <h3>Data & Automatisation</h3>
+                    <ul class="tech-list">
+                        <li class="tech-item">MySQL / PostgreSQL</li>
+                        <li class="tech-item">n8n (Workflow Automation)</li>
+                        <li class="tech-item">API REST integration</li>
+                    </ul>
+                </div>
+
+                <!-- Soft Skills -->
                 <div class="skills-category">
                     <h3>Soft Skills</h3>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Communication</span>
-                            <span>85%</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="--progress-width:85%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Travail d'équipe</span>
-                            <span>90%</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="--progress-width: 90%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Gestion du temps</span>
-                            <span>80%</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="--progress-width: 80%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Résolution de problèmes</span>
-                            <span>88%</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="--progress-width: 88%"></div>
-                        </div>
-                    </div>
-                 
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Adaptabilité</span>
-                            <span>87%</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="--progress-width: 87%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Créativité</span>
-                            <span>83%</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="--progress-width: 83%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Apprentissage continu</span>
-                            <span>92%</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="--progress-width: 92%"></div>
-                        </div>
-                    </div>
+                    <ul class="tech-list">
+                        <li class="tech-item">Résolution de problèmes</li>
+                        <li class="tech-item">Travail d'équipe</li>
+                        <li class="tech-item">Gestion du temps</li>
+                        <li class="tech-item">Adaptabilité</li>
+                    </ul>
                 </div>
             </div>
         </section>
-
-        <!-- Featured projects removed per request: homepage now focuses on hero and skills -->
     </main>
 
-   
     <footer>
-        <p>© 2025 <span>Jersohn Assamoi </span>- Développeur Web Full Stack</p>  
-        <p><a href="mailto:assamoifelixjersohn92@gmail.com">assamoifelixjersohn92@gmail.com</a></p>
-        <p class="copyright">Tous droits réservés</p>
+        <p>Conçu et développé par Jersohn Assamoi &copy; 2025</p>
     </footer>
-    
 
     <script src="script.js"></script>
 </body>
+
 </html>

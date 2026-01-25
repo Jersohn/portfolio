@@ -1,23 +1,31 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>School Management System - Jersohn Assamoi</title>
     <link rel="stylesheet" href="../style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-  
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&family=SF+Mono&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
     <header>
         <nav>
-            <div class="logo">JERSOHN <span>ASSAMOI</span></div>
+            <div class="logo">JERSOHN<span class="highlight">.</span></div>
             <ul class="nav-links">
                 <li><a href="../index.html">Accueil</a></li>
                 <li><a href="apropos.html">À propos</a></li>
-                <li><a href="projets.html">Projets</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="projets.html" class="active">Projets</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a href="contact.html" class="btn">Contact</a></li>
             </ul>
             <div class="burger">
                 <div class="line1"></div>
@@ -29,80 +37,75 @@
 
     <main>
         <section class="project-detail">
+            <!-- Navigation Back -->
+            <a href="projets.html" class="back-btn"><i class="fas fa-arrow-left"></i> Retour aux projets</a>
+
             <div class="project-container">
+                <!-- Gallery Section (Left) -->
                 <div class="project-gallery">
-                    <!-- Image principale -->
-                    <img id="mainImage" src="../image/sms1.png" alt="School Management System" class="main-image">
-                    <img id="mainImage" src="../image/sms2.jpg" alt="School Management System" class="main-image">
-                    <img id="mainImage" src="../image/sms3.jpg" alt="School Management System" class="main-image">
-                    
+                    <img src="../image/sms1.png" alt="Tableau de bord School Management" class="main-image">
+                    <img src="../image/sms2.jpg" alt="Gestion des étudiants" class="main-image">
+                    <img src="../image/sms3.jpg" alt="Emploi du temps" class="main-image">
                 </div>
-                
+
+                <!-- Info Section (Right - Sticky) -->
                 <div class="project-info">
                     <h1 class="project-title">School Management System</h1>
-                    
+
                     <div class="project-meta">
-                        <span class="project-category">
-                            <i class="fas fa-folder"></i> Application Web
-                        </span>
-                        <span class="project-date">
-                            <i class="far fa-calendar-alt"></i> Janvier 2024
-                        </span>
+                        <span class="project-category"><i class="fas fa-code"></i> Application Web</span>
+                        <span class="project-date"><i class="far fa-calendar-alt"></i> Janvier 2024</span>
                     </div>
-                    
+
                     <p class="project-description">
-                        Une plateforme complète de gestion scolaire développée pour automatiser les processus administratifs et pédagogiques. 
-                        Le système inclut des modules pour la gestion des étudiants, des enseignants, des cours, des emplois du temps, 
-                        des notes et des paiements. Une interface intuitive permet aux différents utilisateurs d'accéder aux fonctionnalités 
-                        selon leurs permissions.
+                        Une plateforme complète de gestion scolaire développée pour automatiser les processus
+                        administratifs et pédagogiques.
+                        Le système centralise la gestion des étudiants, des enseignants, des cours et des notes dans une
+                        interface unifiée et sécurisée.
                     </p>
-                    
+
                     <div class="project-features">
                         <h3>Fonctionnalités clés :</h3>
                         <ul class="features-list">
-                            <li>Tableau de bord administratif complet avec statistiques</li>
-                            <li>Gestion des inscriptions et des dossiers étudiants</li>
-                            <li>Planification des cours et emplois du temps dynamiques</li>
-                            <li>Système de notation et bulletins automatisés</li>
-                            <li>Portail parents avec suivi de la progression</li>
-                            <li>Module de paiement sécurisé intégré</li>
-                            <li>Rapports personnalisables et exportables</li>
+                            <li>Tableau de bord administratif avec KPI</li>
+                            <li>Gestion des inscriptions et dossiers</li>
+                            <li>Planification des cours (FullCalendar)</li>
+                            <li>Génération automatique des bulletins</li>
+                            <li>Portail parents/éleves</li>
+                            <li>Paiements et facturation</li>
                         </ul>
                     </div>
-                    
-                    <div class="project-links">
-                        <a href="https://github.com/Jersohn/School-management-systeme" target="_blank" class="project-link github">
-                            <i class="fab fa-github"></i> Code Source
-                        </a>
-                        <a href="https://insetgroup.tn" target="_blank" class="project-link live">
-                            <i class="fas fa-external-link-alt"></i> Voir en ligne
-                        </a>
-                    </div>
-                    
+
                     <div class="tech-stack">
-                        <h3>Technologies utilisées :</h3>
+                        <h3>Technologies :</h3>
                         <div class="tech-tags">
                             <span class="tech-tag">Laravel</span>
                             <span class="tech-tag">Bootstrap</span>
-                            <span class="tech-tag">JavaScript</span>
                             <span class="tech-tag">MySQL</span>
-                            <span class="tech-tag">REST API</span>                     
+                            <span class="tech-tag">REST API</span>
+                            <span class="tech-tag">FullCalendar</span>
                         </div>
+                    </div>
+
+                    <div class="project-links" style="margin-top: 2rem;">
+                        <a href="https://github.com/Jersohn/School-management-systeme" target="_blank"
+                            class="btn btn-secondary">
+                            <i class="fab fa-github"></i> Code Source
+                        </a>
+                        <a href="https://insetgroup.tn" target="_blank" class="btn btn-filled">
+                            <i class="fas fa-external-link-alt"></i> Voir le site
+                        </a>
                     </div>
                 </div>
             </div>
         </section>
-        
-       
     </main>
 
     <footer>
-        <p>© 2025 <span>Jersohn Assamoi</span> - Développeur Web Full Stack</p>  
-        <p><a href="mailto:assamoifelixjersohn92@gmail.com">assamoifelixjersohn92@gmail.com</a></p>
-        <p class="copyright">Tous droits réservés</p>
+        <p>Conçu et développé par Jersohn Assamoi &copy; 2025</p>
     </footer>
 
     <script src="../script.js"></script>
-   
 </body>
+
 </html>

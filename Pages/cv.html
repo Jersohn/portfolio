@@ -1,39 +1,54 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CV - Jersohn Assamoi</title>
     <link rel="stylesheet" href="../style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&family=SF+Mono&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
     <header>
         <nav>
-            <div class="logo">JERSOHN <span>ASSAMOI</span></div>
+            <div class="logo">JERSOHN<span class="highlight">.</span></div>
             <ul class="nav-links">
                 <li><a href="../index.html">Accueil</a></li>
                 <li><a href="apropos.html">À propos</a></li>
                 <li><a href="projets.html">Projets</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cv.html" class="active">CV</a></li>
+                <li><a href="contact.html" class="btn">Contact</a></li>
             </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
         </nav>
     </header>
 
-    <main class="cv-page">
-        <section class="cv-embed" aria-label="CV PDF">
-            <div class="cv-actions">
-                <a href="../doc/cv.pdf" download class="btn">Télécharger le CV (PDF)</a>
-                <a href="../doc/cv.pdf" target="_blank" class="btn btn-outline">Ouvrir dans un nouvel onglet</a>
+    <main class="cv-page" style="padding-top: 100px;">
+        <section class="cv-embed" aria-label="CV PDF" style="max-width: 1000px; margin: 0 auto; padding: 20px;">
+            <div class="cv-actions" style="margin-bottom: 30px; display: flex; justify-content: center; gap: 20px;">
+                <a href="../doc/cv.pdf" download class="btn btn-filled">Télécharger le CV (PDF)</a>
+                <a href="../doc/cv.pdf" target="_blank" class="btn">Ouvrir dans un nouvel onglet</a>
             </div>
-            <div class="cv-frame">
-                <iframe src="../doc/cv.pdf" title="CV Jersohn Assamoi" frameborder="0" width="100%" height="800px"></iframe>
+            <div class="cv-frame" style="box-shadow: 0 10px 30px -10px rgba(2, 12, 27, 0.7); height: 800px;">
+                <iframe src="../doc/cv.pdf" title="CV Jersohn Assamoi" frameborder="0" width="100%" height="100%"
+                    style="border-radius: 8px;"></iframe>
             </div>
         </section>
     </main>
 
     <footer>
-        <p>© 2025 <span>Jersohn Assamoi </span>- Développeur Web Full Stack</p>
+        <p>Conçu et développé par Jersohn Assamoi &copy; 2025</p>
     </footer>
     <script src="../script.js"></script>
 </body>
+
 </html>
