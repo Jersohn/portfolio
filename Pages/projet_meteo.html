@@ -6,27 +6,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Application Météo - Jersohn Assamoi</title>
     <link rel="stylesheet" href="../style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans&display=swap"
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 
 <body>
+    <div class="nav-overlay" aria-hidden="true"></div>
     <header>
-        <nav>
-            <div class="logo">JERSOHN<span class="highlight">.</span></div>
+        <nav aria-label="Navigation principale">
+            <a href="../index.html" class="logo">JERSOHN<span class="highlight">.</span></a>
             <ul class="nav-links">
                 <li><a href="../index.html">Accueil</a></li>
                 <li><a href="apropos.html">À propos</a></li>
                 <li><a href="projets.html" class="active">Projets</a></li>
                 <li><a href="cv.html">CV</a></li>
-                <li><a href="contact.html" class="btn">Contact</a></li>
+                <li><a href="contact.html" class="btn btn-filled">Contact</a></li>
             </ul>
-            <div class="burger">
-                <div class="line1"></div>
-                <div class="line2"></div>
-                <div class="line3"></div>
-            </div>
+            <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><div class="line1"></div><div class="line2"></div><div class="line3"></div></button>
         </nav>
     </header>
 
@@ -94,7 +94,7 @@
     </main>
 
     <footer>
-        <p>Conçu et développé par Jersohn Assamoi &copy; 2025</p>
+        <p>Conçu et développé par Jersohn Assamoi &copy; 2026</p>
     </footer>
 
     <script src="../script.js"></script>

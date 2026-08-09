@@ -4,82 +4,143 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>À propos - Jersohn Assamoi</title>
+    <meta name="description"
+        content="À propos de Jersohn Assamoi — Lead Tech chez ODACE CONSULTING, Full-Stack & automatisation à Abidjan.">
+    <title>À propos — Jersohn Assamoi</title>
     <link rel="stylesheet" href="../style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&family=SF+Mono&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
         rel="stylesheet">
 </head>
 
 <body>
+    <div class="nav-overlay" aria-hidden="true"></div>
     <header>
-        <nav>
-            <div class="logo">JERSOHN<span class="highlight">.</span></div>
+        <nav aria-label="Navigation principale">
+            <a href="../index.html" class="logo">JERSOHN<span class="highlight">.</span></a>
             <ul class="nav-links">
                 <li><a href="../index.html">Accueil</a></li>
                 <li><a href="apropos.html" class="active">À propos</a></li>
                 <li><a href="projets.html">Projets</a></li>
                 <li><a href="cv.html">CV</a></li>
-                <li><a href="contact.html" class="btn">Contact</a></li>
+                <li><a href="contact.html" class="btn btn-filled">Contact</a></li>
             </ul>
-            <div class="burger">
+            <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
                 <div class="line1"></div>
                 <div class="line2"></div>
                 <div class="line3"></div>
-            </div>
+            </button>
         </nav>
     </header>
 
     <main>
-        <section class="about" style="padding-top: 120px;">
+        <section class="about">
             <div class="container">
-                <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 50px; align-items: start;">
-                    <div class="about-image">
-                        <!-- Placeholder or existing image, ensure styling keeps it responsive -->
-                        <img src="../image/photo.png" alt="Photo de Jersohn"
-                            style="width: 100%; border-radius: 8px; box-shadow: 0 10px 30px -10px rgba(2,12,27,0.7); border: 2px solid var(--accent);">
+                <div class="about-layout">
+                    <div class="about-portrait reveal">
+                        <img src="../image/photo.png" alt="Portrait de Jersohn Assamoi" width="720" height="900">
+                        <div class="about-portrait-frame" aria-hidden="true"></div>
                     </div>
+
                     <div class="about-content">
-                        <h1 style="margin-bottom: 20px;">À propos de <span class="highlight">moi</span></h1>
-                        <div class="text-content"
-                            style="color: var(--text-secondary); font-size: 1.1rem; margin-bottom: 30px;">
-                            <p style="margin-bottom: 20px;">
-                                Développeur Web Full Stack passionné, je conçois et livre des applications web robustes
-                                et automatisées.
-                                Avec une expertise en <strong>PHP/Laravel</strong> pour le back-end et
-                                <strong>React</strong> pour le front-end,
-                                je crée des solutions complètes et performantes.
+                        <span class="section-kicker reveal">Profil</span>
+                        <h1 class="reveal">À propos de <span class="highlight">moi</span></h1>
+
+                        <div class="text-content reveal">
+                            <p>
+                                Je suis <strong>ASSAMOI Félix Jersohn</strong>, <strong>Lead Tech</strong> chez
+                                ODACE CONSULTING, Full-Stack et spécialiste en automatisation des processus,
+                                basé à <strong>Abidjan</strong>. Avec trois ans d'expérience, je pilote la vision
+                                technique, les choix d'architecture et la livraison — du besoin à la mise en production.
                             </p>
-                            <p style="margin-bottom: 20px;">
-                                Mon approche intègre également l'automatisation des workflows via <strong>n8n</strong>
-                                et une gestion rigoureuse
-                                des déploiements avec <strong>Docker</strong> et les pipelines CI/CD. Je privilégie le
-                                code propre,
-                                maintenable et une expérience utilisateur fluide.
+                            <p>
+                                Ma stack s'est élargie avec les projets : <strong>JavaScript / TypeScript</strong>,
+                                <strong>Node.js</strong>, <strong>Next.js</strong>, <strong>React</strong>,
+                                <strong>PHP / Laravel</strong>, <strong>Python</strong>, automatisation avec
+                                <strong>n8n</strong> (et intégrations IA), APIs REST, <strong>Supabase</strong>,
+                                <strong>PostgreSQL / MySQL</strong>,
+                                <strong>Docker</strong>, CI/CD (<strong>GitLab CI</strong>, <strong>GitHub Actions</strong>,
+                                <strong>Jenkins</strong>) et cloud <strong>AWS</strong>. Chez ODACE CONSULTING, j'encadre et livre
+                                notamment une GED intelligente, un recrutement automatisé et des plateformes multi-acteurs.
+                            </p>
+                            <p>
+                                Ce qui m'anime : digitaliser ce qui fait perdre du temps, choisir la bonne techno
+                                pour le besoin, et livrer du code maintenable — avec rigueur et esprit d'équipe.
                             </p>
                         </div>
 
-                        <div class="social-links" style="display: flex; gap: 15px; flex-wrap: wrap;">
-                            <a href="https://github.com/Jersohn" target="_blank" class="btn">
-                                GitHub
-                            </a>
-                            <a href="https://linkedin.com/in/felix-jersohn-assamoi" target="_blank" class="btn">
-                                LinkedIn
-                            </a>
-                            <a href="../doc/cv.pdf" download="CV_Jersohn_Assamoi.pdf" class="btn btn-filled">
-                                Télécharger mon CV
-                            </a>
+                        <div class="about-meta reveal">
+                            <div class="about-meta-item">
+                                <span>Localisation</span>
+                                <span>Abidjan, Côte d'Ivoire</span>
+                            </div>
+                            <div class="about-meta-item">
+                                <span>Focus</span>
+                                <span>Lead Tech · Automatisation · Cloud</span>
+                            </div>
+                            <div class="about-meta-item">
+                                <span>Langues</span>
+                                <span>Français · Anglais (B1.2)</span>
+                            </div>
+                            <div class="about-meta-item">
+                                <span>Disponibilité</span>
+                                <span>Ouvert aux opportunités</span>
+                            </div>
+                        </div>
+
+                        <div class="social-links reveal">
+                            <a href="https://github.com/Jersohn" target="_blank" rel="noopener noreferrer" class="btn">GitHub</a>
+                            <a href="https://www.linkedin.com/in/felix-jersohn-assamoi" target="_blank" rel="noopener noreferrer" class="btn">LinkedIn</a>
+                            <a href="../doc/cv.pdf" download="CV_Jersohn_Assamoi.pdf" class="btn btn-filled">Télécharger mon CV</a>
                         </div>
                     </div>
+                </div>
+
+                <div class="timeline">
+                    <span class="section-kicker reveal">Parcours</span>
+                    <div class="section-title reveal">
+                        <h2>Expérience récente</h2>
+                    </div>
+                    <ul class="timeline-list">
+                        <li class="timeline-item reveal">
+                            <time>09/2025 — Aujourd'hui</time>
+                            <h3>Lead Tech — ODACE CONSULTING</h3>
+                            <p class="place">Côte d'Ivoire</p>
+                            <p>
+                                Pilotage technique des projets : architecture, stack et qualité de livraison.
+                                Conception d'une GED intelligente automatisée avec n8n, système de recrutement
+                                automatisé et IHM React pour la gestion des candidatures. Refonte du site corporate
+                                (migration WordPress vers infrastructure interne).
+                            </p>
+                        </li>
+                        <li class="timeline-item reveal reveal-delay-1">
+                            <time>01/2024 — 06/2025</time>
+                            <h3>Développeur web &amp; DevOps Junior — Perfect Software And Training</h3>
+                            <p class="place">Tunisie</p>
+                            <p>
+                                Application complète de gestion scolaire avec Laravel, intégration d'API tierces,
+                                optimisation des performances, pipelines CI/CD GitLab et déploiement cloud AWS.
+                            </p>
+                        </li>
+                        <li class="timeline-item reveal reveal-delay-2">
+                            <time>2022 — 2023</time>
+                            <h3>Développeur Web Freelance — BestVisuel</h3>
+                            <p class="place">Tunisie</p>
+                            <p>
+                                Site dynamique pour une entreprise de modélisation 3D, avec WordPress et Elementor Pro :
+                                mise en valeur du portfolio et expérience visuelle soignée.
+                            </p>
+                        </li>
+                    </ul>
                 </div>
             </div>
         </section>
     </main>
 
     <footer>
-        <p>Conçu et développé par Jersohn Assamoi &copy; 2025</p>
+        <p>Conçu et développé par Jersohn Assamoi &copy; 2026</p>
     </footer>
 
     <script src="../script.js"></script>

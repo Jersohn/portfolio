@@ -4,109 +4,142 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio de Jersohn Assamoi — Développeur Web Full Stack & DevOps.">
-    <title>Jersohn Assamoi | Développeur Full Stack</title>
+    <meta name="description"
+        content="Portfolio de Jersohn Assamoi — Lead Tech chez ODACE CONSULTING. Full-Stack, automatisation n8n, DevOps & cloud.">
+    <title>Jersohn Assamoi | Lead Tech — Full-Stack & Automatisation</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&family=SF+Mono&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
         rel="stylesheet">
 </head>
 
 <body>
+    <div class="nav-overlay" aria-hidden="true"></div>
     <header>
-        <nav>
-            <div class="logo">JERSOHN<span class="highlight">.</span></div>
+        <nav aria-label="Navigation principale">
+            <a href="index.html" class="logo">JERSOHN<span class="highlight">.</span></a>
             <ul class="nav-links">
                 <li><a href="index.html" class="active">Accueil</a></li>
                 <li><a href="Pages/apropos.html">À propos</a></li>
                 <li><a href="Pages/projets.html">Projets</a></li>
                 <li><a href="Pages/cv.html">CV</a></li>
-                <li><a href="Pages/contact.html" class="btn">Contact</a></li>
+                <li><a href="Pages/contact.html" class="btn btn-filled">Contact</a></li>
             </ul>
-            <div class="burger">
+            <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
                 <div class="line1"></div>
                 <div class="line2"></div>
                 <div class="line3"></div>
-            </div>
+            </button>
         </nav>
     </header>
 
     <main>
-        <section class="hero">
+        <section class="hero" aria-label="Présentation">
+            <div class="hero-visual">
+                <img src="image/photo.png" alt="Jersohn Assamoi, développeur Full-Stack" width="900" height="1200">
+            </div>
             <div class="hero-content">
-                <span class="hero-greeting">Bonjour, je m'appelle</span>
-                <h1>Jersohn Assamoi.</h1>
-                <h2 class="hero-role">Je conçois des expériences web digitales.</h2>
+                <h1 class="hero-brand">JERSOHN<span class="dot">.</span></h1>
+                <p class="hero-role">Lead Tech chez ODACE CONSULTING — Full-Stack, automatisation &amp; DevOps.</p>
                 <p class="hero-description">
-                    Développeur Web Full-Stack et passionné par l'automatisation. J'aide les entreprises à transformer
-                    leurs idées en solutions performantes, axées sur l'accessibilité et l'optimisation des processus.
+                    Je conçois des solutions de bout en bout : interfaces, APIs, automatisation (n8n / IA),
+                    bases de données et mise en production (Docker, CI/CD, AWS).
                 </p>
-
                 <div class="hero-ctas">
                     <a href="Pages/projets.html" class="btn btn-filled">Voir mes projets</a>
-                    <a href="Pages/cv.html" class="btn">Mon CV</a>
+                    <a href="Pages/contact.html" class="btn">Me contacter</a>
+                </div>
+                <div class="hero-scroll" aria-hidden="true">
+                    <span class="hero-scroll-line"></span>
+                    Scroll
                 </div>
             </div>
         </section>
 
         <section class="skills" id="skills">
-            <div class="section-title">
-                <h2>Compétences Techniques</h2>
+            <span class="section-kicker reveal">Expertise</span>
+            <div class="section-title reveal">
+                <h2>Compétences</h2>
             </div>
+            <p class="skills-lead reveal">
+                Stack actuelle : développement web, automatisation intelligente, data et déploiement cloud —
+                selon les besoins du projet, pas une seule techno.
+            </p>
 
             <div class="skills-grid">
-                <!-- Stack Backend & Langages -->
-                <div class="skills-category">
-                    <h3>Langages & Frameworks</h3>
+                <article class="skills-category reveal">
+                    <h3><span>/</span>Langages &amp; frameworks</h3>
                     <ul class="tech-list">
-                        <li class="tech-item">PHP / Laravel</li>
                         <li class="tech-item">JavaScript (ES6+)</li>
+                        <li class="tech-item">TypeScript</li>
+                        <li class="tech-item">Node.js</li>
+                        <li class="tech-item">Next.js</li>
                         <li class="tech-item">React.js</li>
+                        <li class="tech-item">PHP / Laravel</li>
                         <li class="tech-item">Python</li>
-                        <li class="tech-item">Bash Scripting</li>
+                        <li class="tech-item">Bash</li>
+                        <li class="tech-item">WordPress</li>
                     </ul>
-                </div>
+                </article>
 
-                <!-- DevOps & Cloud -->
-                <div class="skills-category">
-                    <h3>DevOps & Cloud</h3>
+                <article class="skills-category reveal reveal-delay-1">
+                    <h3><span>/</span>Automatisation &amp; IA</h3>
+                    <ul class="tech-list">
+                        <li class="tech-item">n8n</li>
+                        <li class="tech-item">Workflows métier</li>
+                        <li class="tech-item">API REST</li>
+                        <li class="tech-item">Intégrations IA</li>
+                        <li class="tech-item">JWT / auth</li>
+                        <li class="tech-item">Webhooks</li>
+                    </ul>
+                </article>
+
+                <article class="skills-category reveal reveal-delay-2">
+                    <h3><span>/</span>DevOps &amp; Cloud</h3>
                     <ul class="tech-list">
                         <li class="tech-item">Docker</li>
-                        <li class="tech-item">CI/CD (GitLab, GitHub Actions, Jenkins)</li>
+                        <li class="tech-item">GitLab CI</li>
+                        <li class="tech-item">GitHub Actions</li>
+                        <li class="tech-item">Jenkins</li>
                         <li class="tech-item">AWS (EC2, S3, RDS)</li>
-                        <li class="tech-item">Linux (Ubuntu, CentOS)</li>
-                        <li class="tech-item">Git</li>
+                        <li class="tech-item">Linux / Git</li>
                     </ul>
-                </div>
+                </article>
 
-                <!-- Data & Automation -->
-                <div class="skills-category">
-                    <h3>Data & Automatisation</h3>
+                <article class="skills-category reveal reveal-delay-3">
+                    <h3><span>/</span>Data &amp; infra</h3>
                     <ul class="tech-list">
-                        <li class="tech-item">MySQL / PostgreSQL</li>
-                        <li class="tech-item">n8n (Workflow Automation)</li>
-                        <li class="tech-item">API REST integration</li>
+                        <li class="tech-item">Supabase</li>
+                        <li class="tech-item">PostgreSQL</li>
+                        <li class="tech-item">MySQL</li>
+                        <li class="tech-item">NAS / stockage</li>
+                        <li class="tech-item">VMware / VirtualBox</li>
+                        <li class="tech-item">Windows Server</li>
                     </ul>
-                </div>
+                </article>
+            </div>
 
-                <!-- Soft Skills -->
-                <div class="skills-category">
-                    <h3>Soft Skills</h3>
-                    <ul class="tech-list">
-                        <li class="tech-item">Résolution de problèmes</li>
-                        <li class="tech-item">Travail d'équipe</li>
-                        <li class="tech-item">Gestion du temps</li>
-                        <li class="tech-item">Adaptabilité</li>
-                    </ul>
+            <div class="stats-strip reveal">
+                <div class="stat">
+                    <span class="stat-value" data-target="3" data-suffix="+">0</span>
+                    <span class="stat-label">Ans d'expérience</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-value" data-target="6" data-suffix="+">0</span>
+                    <span class="stat-label">Projets livrés</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-value" data-target="3" data-suffix="">0</span>
+                    <span class="stat-label">Pays / contextes</span>
                 </div>
             </div>
         </section>
     </main>
 
     <footer>
-        <p>Conçu et développé par Jersohn Assamoi &copy; 2025</p>
+        <p>Conçu et développé par Jersohn Assamoi &copy; 2026</p>
     </footer>
 
     <script src="script.js"></script>

@@ -4,54 +4,63 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - Jersohn Assamoi</title>
+    <meta name="description" content="Contacter Jersohn Assamoi — développeur Full-Stack à Abidjan.">
+    <title>Contact — Jersohn Assamoi</title>
     <link rel="stylesheet" href="../style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&family=SF+Mono&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
         rel="stylesheet">
 </head>
 
 <body>
+    <div class="nav-overlay" aria-hidden="true"></div>
     <header>
-        <nav>
-            <div class="logo">JERSOHN<span class="highlight">.</span></div>
+        <nav aria-label="Navigation principale">
+            <a href="../index.html" class="logo">JERSOHN<span class="highlight">.</span></a>
             <ul class="nav-links">
                 <li><a href="../index.html">Accueil</a></li>
                 <li><a href="apropos.html">À propos</a></li>
                 <li><a href="projets.html">Projets</a></li>
                 <li><a href="cv.html">CV</a></li>
-                <li><a href="contact.html" class="active btn-filled">Contact</a></li>
+                <li><a href="contact.html" class="active btn btn-filled">Contact</a></li>
             </ul>
-            <div class="burger">
+            <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
                 <div class="line1"></div>
                 <div class="line2"></div>
                 <div class="line3"></div>
-            </div>
+            </button>
         </nav>
     </header>
 
     <main>
         <section class="contact">
-            <h1>Parlons de votre <span class="highlight">projet</span>.</h1>
-            <p style="text-align: center; color: var(--text-secondary); margin-bottom: 2rem;">
-                Une idée ? Un besoin ? Ou simplement envie de dire bonjour ? Remplissez ce formulaire et je vous
-                répondrai au plus vite.
+            <span class="section-kicker reveal">Contact</span>
+            <h1 class="reveal">Parlons de votre <span class="highlight">projet</span></h1>
+            <p class="contact-lead reveal">
+                Une idée, un besoin d'automatisation ou une opportunité ? Écrivez-moi — je réponds rapidement.
             </p>
-            <form id="contact-form">
+
+            <div class="contact-direct reveal">
+                <a href="mailto:assamoifelixjersohn92@gmail.com">assamoifelixjersohn92@gmail.com</a>
+                <a href="tel:+2250759692165">(+225) 07 59 69 21 65</a>
+                <a href="https://www.linkedin.com/in/felix-jersohn-assamoi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+
+            <form id="contact-form" class="reveal" novalidate>
                 <div class="form-group">
                     <label for="name">Nom</label>
-                    <input type="text" id="name" name="name" required placeholder="Votre nom">
+                    <input type="text" id="name" name="name" required placeholder="Votre nom" autocomplete="name">
                 </div>
                 <div class="form-group">
                     <label for="email">Email</label>
-                    <input type="email" id="email" name="email" required placeholder="Votre email">
+                    <input type="email" id="email" name="email" required placeholder="vous@entreprise.com" autocomplete="email">
                 </div>
                 <div class="form-group">
                     <label for="message">Message</label>
                     <textarea id="message" name="message" rows="5" required
-                        placeholder="Comment puis-je vous aider ?"></textarea>
+                        placeholder="Parlez-moi de votre besoin…"></textarea>
                 </div>
                 <button type="submit" class="btn btn-filled">Envoyer le message</button>
             </form>
@@ -59,33 +68,32 @@
     </main>
 
     <footer>
-        <p>Conçu et développé par Jersohn Assamoi &copy; 2025</p>
+        <p>Conçu et développé par Jersohn Assamoi &copy; 2026</p>
     </footer>
 
     <script src="../script.js"></script>
     <script>
-        // Validation simple
         document.getElementById('contact-form').addEventListener('submit', function (e) {
             e.preventDefault();
-            const name = document.getElementById('name').value;
-            const email = document.getElementById('email').value;
-            const message = document.getElementById('message').value;
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
+            if (!name || !email || !message) return;
 
-            if (name && email && message) {
-                // Simulation d'envoi
-                const btn = this.querySelector('button');
-                const originalText = btn.textContent;
-                btn.textContent = 'Message envoyé !';
-                btn.style.backgroundColor = '#64ffda';
-                btn.style.color = '#0a192f';
+            const btn = this.querySelector('button');
+            const originalText = btn.textContent;
+            btn.textContent = 'Message prêt — ouverture mail…';
+            btn.disabled = true;
 
-                setTimeout(() => {
-                    this.reset();
-                    btn.textContent = originalText;
-                    btn.style.backgroundColor = '';
-                    btn.style.color = '';
-                }, 3000);
-            }
+            const subject = encodeURIComponent('Contact portfolio — ' + name);
+            const body = encodeURIComponent(message + '\n\n— ' + name + ' (' + email + ')');
+            window.location.href = 'mailto:assamoifelixjersohn92@gmail.com?subject=' + subject + '&body=' + body;
+
+            setTimeout(() => {
+                this.reset();
+                btn.textContent = originalText;
+                btn.disabled = false;
+            }, 2500);
         });
     </script>
 </body>
