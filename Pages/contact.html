@@ -49,6 +49,9 @@
             </div>
 
             <form id="contact-form" class="reveal" novalidate>
+                <!-- Anti-spam honeypot -->
+                <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="form-honeypot" aria-hidden="true">
+
                 <div class="form-group">
                     <label for="name">Nom</label>
                     <input type="text" id="name" name="name" required placeholder="Votre nom" autocomplete="name">
@@ -62,6 +65,7 @@
                     <textarea id="message" name="message" rows="5" required
                         placeholder="Parlez-moi de votre besoin…"></textarea>
                 </div>
+                <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
                 <button type="submit" class="btn btn-filled">Envoyer le message</button>
             </form>
         </section>
@@ -73,28 +77,75 @@
 
     <script src="../script.js"></script>
     <script>
-        document.getElementById('contact-form').addEventListener('submit', function (e) {
-            e.preventDefault();
-            const name = document.getElementById('name').value.trim();
-            const email = document.getElementById('email').value.trim();
-            const message = document.getElementById('message').value.trim();
-            if (!name || !email || !message) return;
+        (function () {
+            const form = document.getElementById('contact-form');
+            const statusEl = document.getElementById('form-status');
+            const endpoint = 'https://formsubmit.co/ajax/assamoifelixjersohn92@gmail.com';
 
-            const btn = this.querySelector('button');
-            const originalText = btn.textContent;
-            btn.textContent = 'Message prêt — ouverture mail…';
-            btn.disabled = true;
+            form.addEventListener('submit', async function (e) {
+                e.preventDefault();
 
-            const subject = encodeURIComponent('Contact portfolio — ' + name);
-            const body = encodeURIComponent(message + '\n\n— ' + name + ' (' + email + ')');
-            window.location.href = 'mailto:assamoifelixjersohn92@gmail.com?subject=' + subject + '&body=' + body;
+                const name = document.getElementById('name').value.trim();
+                const email = document.getElementById('email').value.trim();
+                const message = document.getElementById('message').value.trim();
+                const honeypot = form.querySelector('[name="_gotcha"]').value;
 
-            setTimeout(() => {
-                this.reset();
-                btn.textContent = originalText;
-                btn.disabled = false;
-            }, 2500);
-        });
+                if (honeypot) return;
+
+                if (!name || !email || !message) {
+                    statusEl.textContent = 'Merci de remplir tous les champs.';
+                    statusEl.className = 'form-status is-error';
+                    return;
+                }
+
+                const btn = form.querySelector('button[type="submit"]');
+                const originalText = btn.textContent;
+                btn.textContent = 'Envoi en cours…';
+                btn.disabled = true;
+                statusEl.textContent = '';
+                statusEl.className = 'form-status';
+
+                try {
+                    const response = await fetch(endpoint, {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'Accept': 'application/json'
+                        },
+                        body: JSON.stringify({
+                            name: name,
+                            email: email,
+                            message: message,
+                            _subject: 'Nouveau message portfolio — ' + name,
+                            _replyto: email,
+                            _template: 'table'
+                        })
+                    });
+
+                    const data = await response.json().catch(function () { return {}; });
+
+                    if (!response.ok) {
+                        throw new Error(data.message || 'Erreur lors de l\'envoi');
+                    }
+
+                    form.reset();
+                    statusEl.textContent = 'Message envoyé. Je vous répondrai rapidement.';
+                    statusEl.className = 'form-status is-success';
+                    btn.textContent = 'Message envoyé';
+                } catch (err) {
+                    statusEl.textContent = 'Envoi impossible pour le moment. Écrivez-moi directement à assamoifelixjersohn92@gmail.com.';
+                    statusEl.className = 'form-status is-error';
+                    btn.textContent = originalText;
+                } finally {
+                    btn.disabled = false;
+                    setTimeout(function () {
+                        if (btn.textContent === 'Message envoyé') {
+                            btn.textContent = originalText;
+                        }
+                    }, 3500);
+                }
+            });
+        })();
     </script>
 </body>
 
