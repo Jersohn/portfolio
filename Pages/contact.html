@@ -1,10 +1,17 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Contacter Jersohn Assamoi — développeur Full-Stack à Abidjan.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#12141a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Jersohn">
+    <link rel="manifest" href="../manifest.json">
+    <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+    <meta name="description" data-i18n-content="meta.contactDesc" content="Contact Jersohn Assamoi — Tech Lead and full-stack developer in Bucharest.">
     <title>Contact — Jersohn Assamoi</title>
     <link rel="stylesheet" href="../style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,73 +21,80 @@
         rel="stylesheet">
 </head>
 
-<body>
+<body data-title-key="meta.contactTitle">
     <div class="nav-overlay" aria-hidden="true"></div>
     <header>
-        <nav aria-label="Navigation principale">
+        <nav aria-label="Main navigation" data-i18n-aria="nav.main">
             <a href="../index.html" class="logo">JERSOHN<span class="highlight">.</span></a>
             <ul class="nav-links">
-                <li><a href="../index.html">Accueil</a></li>
-                <li><a href="apropos.html">À propos</a></li>
-                <li><a href="projets.html">Projets</a></li>
-                <li><a href="cv.html">CV</a></li>
-                <li><a href="contact.html" class="active btn btn-filled">Contact</a></li>
+                <li><a href="../index.html" data-i18n="nav.home">Home</a></li>
+                <li><a href="apropos.html" data-i18n="nav.about">About</a></li>
+                <li><a href="projets.html" data-i18n="nav.projects">Projects</a></li>
+                <li><a href="cv.html" data-i18n="nav.cv">CV</a></li>
+                <li><a href="contact.html" class="active btn btn-filled" data-i18n="nav.contact">Contact</a></li>
             </ul>
-            <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
-                <div class="line1"></div>
-                <div class="line2"></div>
-                <div class="line3"></div>
-            </button>
+            <div class="nav-end">
+                <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="nav.lang">
+                    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+                    <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+                    <button type="button" data-lang="ro" aria-pressed="false">RO</button>
+                </div>
+                <button class="burger" type="button" aria-label="Open menu" data-i18n-aria="nav.open" aria-expanded="false">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </button>
+            </div>
         </nav>
     </header>
 
     <main>
         <section class="contact">
-            <span class="section-kicker reveal">Contact</span>
-            <h1 class="reveal">Parlons de votre <span class="highlight">projet</span></h1>
-            <p class="contact-lead reveal">
-                Une idée, un besoin d'automatisation ou une opportunité ? Écrivez-moi — je réponds rapidement.
+            <span class="section-kicker reveal" data-i18n="contact.kicker">Contact</span>
+            <h1 class="reveal" data-i18n-html="contact.title">Let’s talk about your <span class="highlight">project</span></h1>
+            <p class="contact-lead reveal" data-i18n="contact.lead">
+                An idea, an automation need or an opportunity? Write to me — I reply quickly.
             </p>
 
             <div class="contact-direct reveal">
-                <a href="mailto:assamoifelixjersohn92@gmail.com">assamoifelixjersohn92@gmail.com</a>
-                <a href="tel:+2250759692165">(+225) 07 59 69 21 65</a>
+                <a href="mailto:jersohnassamoi@gmail.com">jersohnassamoi@gmail.com</a>
+                <a href="tel:+40723800570">(+40) 723 800 570</a>
                 <a href="https://www.linkedin.com/in/felix-jersohn-assamoi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
 
             <form id="contact-form" class="reveal" novalidate>
-                <!-- Anti-spam honeypot -->
                 <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="form-honeypot" aria-hidden="true">
 
                 <div class="form-group">
-                    <label for="name">Nom</label>
-                    <input type="text" id="name" name="name" required placeholder="Votre nom" autocomplete="name">
+                    <label for="name" data-i18n="contact.name">Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Your name" data-i18n-placeholder="contact.namePh" autocomplete="name">
                 </div>
                 <div class="form-group">
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email" required placeholder="vous@entreprise.com" autocomplete="email">
+                    <label for="email" data-i18n="contact.email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="you@company.com" data-i18n-placeholder="contact.emailPh" autocomplete="email">
                 </div>
                 <div class="form-group">
-                    <label for="message">Message</label>
+                    <label for="message" data-i18n="contact.message">Message</label>
                     <textarea id="message" name="message" rows="5" required
-                        placeholder="Parlez-moi de votre besoin…"></textarea>
+                        placeholder="Tell me about your need…" data-i18n-placeholder="contact.msgPh"></textarea>
                 </div>
                 <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
-                <button type="submit" class="btn btn-filled">Envoyer le message</button>
+                <button type="submit" class="btn btn-filled" data-i18n="contact.submit">Send message</button>
             </form>
         </section>
     </main>
 
     <footer>
-        <p>Conçu et développé par Jersohn Assamoi &copy; 2026</p>
+        <p data-i18n="footer">Designed and developed by Jersohn Assamoi © 2026</p>
     </footer>
 
+    <script src="../i18n.js"></script>
     <script src="../script.js"></script>
     <script>
         (function () {
             const form = document.getElementById('contact-form');
             const statusEl = document.getElementById('form-status');
-            const endpoint = 'https://formsubmit.co/ajax/assamoifelixjersohn92@gmail.com';
+            const endpoint = 'https://formsubmit.co/ajax/jersohnassamoi@gmail.com';
 
             form.addEventListener('submit', async function (e) {
                 e.preventDefault();
@@ -89,18 +103,18 @@
                 const email = document.getElementById('email').value.trim();
                 const message = document.getElementById('message').value.trim();
                 const honeypot = form.querySelector('[name="_gotcha"]').value;
+                const translate = window.t || function (key) { return key; };
 
                 if (honeypot) return;
 
                 if (!name || !email || !message) {
-                    statusEl.textContent = 'Merci de remplir tous les champs.';
+                    statusEl.textContent = translate('contact.required');
                     statusEl.className = 'form-status is-error';
                     return;
                 }
 
                 const btn = form.querySelector('button[type="submit"]');
-                const originalText = btn.textContent;
-                btn.textContent = 'Envoi en cours…';
+                btn.textContent = translate('contact.sending');
                 btn.disabled = true;
                 statusEl.textContent = '';
                 statusEl.className = 'form-status';
@@ -116,7 +130,7 @@
                             name: name,
                             email: email,
                             message: message,
-                            _subject: 'Nouveau message portfolio — ' + name,
+                            _subject: 'New portfolio message — ' + name,
                             _replyto: email,
                             _template: 'table'
                         })
@@ -125,28 +139,29 @@
                     const data = await response.json().catch(function () { return {}; });
 
                     if (!response.ok) {
-                        throw new Error(data.message || 'Erreur lors de l\'envoi');
+                        throw new Error(data.message || 'Send error');
                     }
 
                     form.reset();
-                    statusEl.textContent = 'Message envoyé. Je vous répondrai rapidement.';
+                    statusEl.textContent = translate('contact.sent');
                     statusEl.className = 'form-status is-success';
-                    btn.textContent = 'Message envoyé';
+                    btn.textContent = translate('contact.sentBtn');
                 } catch (err) {
-                    statusEl.textContent = 'Envoi impossible pour le moment. Écrivez-moi directement à assamoifelixjersohn92@gmail.com.';
+                    statusEl.textContent = translate('contact.fail');
                     statusEl.className = 'form-status is-error';
-                    btn.textContent = originalText;
+                    btn.textContent = translate('contact.submit');
                 } finally {
                     btn.disabled = false;
                     setTimeout(function () {
-                        if (btn.textContent === 'Message envoyé') {
-                            btn.textContent = originalText;
+                        if (btn.textContent === translate('contact.sentBtn')) {
+                            btn.textContent = translate('contact.submit');
                         }
                     }, 3500);
                 }
             });
         })();
     </script>
+    <script src="../pwa.js"></script>
 </body>
 
 </html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#12141a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Jersohn">
+    <link rel="manifest" href="../manifest.json">
+    <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+    <title>HAKUNA MATATA — Jersohn Assamoi</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="nav-overlay" aria-hidden="true"></div>
+    <header>
+        <nav aria-label="Main navigation" data-i18n-aria="nav.main">
+            <a href="../index.html" class="logo">JERSOHN<span class="highlight">.</span></a>
+            <ul class="nav-links">
+                <li><a href="../index.html" data-i18n="nav.home">Home</a></li>
+                <li><a href="apropos.html" data-i18n="nav.about">About</a></li>
+                <li><a href="projets.html" data-i18n="nav.projects">Projects</a></li>
+                <li><a href="cv.html" data-i18n="nav.cv">CV</a></li>
+                <li><a href="contact.html" class="btn btn-filled" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+            <div class="nav-end">
+                <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="nav.lang">
+                    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+                    <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+                    <button type="button" data-lang="ro" aria-pressed="false">RO</button>
+                </div>
+                <button class="burger" type="button" aria-label="Open menu" data-i18n-aria="nav.open" aria-expanded="false"><div class="line1"></div><div class="line2"></div><div class="line3"></div></button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="project-detail">
+            <a href="projets.html" class="back-btn" data-i18n="project.back">Back to projects</a>
+            <div class="project-container">
+                <div class="confidential-placeholder">
+                    <div class="confidential-icon">🔒</div>
+                    <h3 data-i18n="project.confidential">Confidential interface</h3>
+                    <p class="confidential-text" data-i18n="project.confidentialText">This project was delivered for a client. Interfaces are covered by confidentiality and cannot be shown publicly.</p>
+                </div>
+                <div class="project-info">
+                    <h1 class="project-title" data-i18n="detail.hakuna.title">HAKUNA MATATA</h1>
+                    <div class="project-meta">
+                        <span class="project-category" data-i18n="detail.hakuna.category">SaaS / Project tracking</span>
+                        <span class="project-date" data-i18n="detail.hakuna.date">Jun 2026 — Present</span>
+                    </div>
+                    <p class="project-description" data-i18n="detail.hakuna.desc">Multi-tenant SaaS used to track projects, tasks, team capacity and timesheets. As Tech Lead I led the project and coordinated a team of six developers.</p>
+                    <div class="project-features">
+                        <h3 data-i18n="project.features">Key contributions</h3>
+                        <ul class="features-list">
+                            <li data-i18n="detail.hakuna.f1">Led delivery and coordinated six developers</li>
+                            <li data-i18n="detail.hakuna.f2">Project, task and timesheet tracking</li>
+                            <li data-i18n="detail.hakuna.f3">Team capacity planning</li>
+                            <li data-i18n="detail.hakuna.f4">Multi-tenant SaaS architecture</li>
+                        </ul>
+                    </div>
+                    <div class="tech-stack">
+                        <h3 data-i18n="project.tech">Technologies</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Vite</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                            <span class="tech-tag">Supabase</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer><p data-i18n="footer">Designed and developed by Jersohn Assamoi © 2026</p></footer>
+    <script src="../i18n.js"></script>
+    <script src="../script.js"></script>
+    <script src="../pwa.js"></script>
+</body>
+</html>

@@ -1,12 +1,19 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="À propos de Jersohn Assamoi — Lead Tech chez ODACE CONSULTING, Full-Stack & automatisation à Abidjan.">
-    <title>À propos — Jersohn Assamoi</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#12141a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Jersohn">
+    <link rel="manifest" href="../manifest.json">
+    <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+    <meta name="description" data-i18n-content="meta.aboutDesc"
+        content="About Félix Jersohn Assamoi — Tech Lead and full-stack developer based in Bucharest, Romania.">
+    <title>About — Jersohn Assamoi</title>
     <link rel="stylesheet" href="../style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,23 +22,30 @@
         rel="stylesheet">
 </head>
 
-<body>
+<body data-title-key="meta.aboutTitle">
     <div class="nav-overlay" aria-hidden="true"></div>
     <header>
-        <nav aria-label="Navigation principale">
+        <nav aria-label="Main navigation" data-i18n-aria="nav.main">
             <a href="../index.html" class="logo">JERSOHN<span class="highlight">.</span></a>
             <ul class="nav-links">
-                <li><a href="../index.html">Accueil</a></li>
-                <li><a href="apropos.html" class="active">À propos</a></li>
-                <li><a href="projets.html">Projets</a></li>
-                <li><a href="cv.html">CV</a></li>
-                <li><a href="contact.html" class="btn btn-filled">Contact</a></li>
+                <li><a href="../index.html" data-i18n="nav.home">Home</a></li>
+                <li><a href="apropos.html" class="active" data-i18n="nav.about">About</a></li>
+                <li><a href="projets.html" data-i18n="nav.projects">Projects</a></li>
+                <li><a href="cv.html" data-i18n="nav.cv">CV</a></li>
+                <li><a href="contact.html" class="btn btn-filled" data-i18n="nav.contact">Contact</a></li>
             </ul>
-            <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
-                <div class="line1"></div>
-                <div class="line2"></div>
-                <div class="line3"></div>
-            </button>
+            <div class="nav-end">
+                <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="nav.lang">
+                    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+                    <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+                    <button type="button" data-lang="ro" aria-pressed="false">RO</button>
+                </div>
+                <button class="burger" type="button" aria-label="Open menu" data-i18n-aria="nav.open" aria-expanded="false">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </button>
+            </div>
         </nav>
     </header>
 
@@ -40,98 +54,123 @@
             <div class="container">
                 <div class="about-layout">
                     <div class="about-portrait reveal">
-                        <img src="../image/photo.png" alt="Portrait de Jersohn Assamoi" width="720" height="900">
+                        <img src="../image/photo.png" alt="Portrait of Jersohn Assamoi" data-i18n-alt="about.photoAlt" width="720" height="900">
                         <div class="about-portrait-frame" aria-hidden="true"></div>
                     </div>
 
                     <div class="about-content">
-                        <span class="section-kicker reveal">Profil</span>
-                        <h1 class="reveal">À propos de <span class="highlight">moi</span></h1>
+                        <span class="section-kicker reveal" data-i18n="about.kicker">Profile</span>
+                        <h1 class="reveal" data-i18n-html="about.title">About <span class="highlight">me</span></h1>
 
                         <div class="text-content reveal">
-                            <p>
-                                Je suis <strong>ASSAMOI Félix Jersohn</strong>, <strong>Lead Tech</strong> chez
-                                ODACE CONSULTING, Full-Stack et spécialiste en automatisation des processus,
-                                basé à <strong>Abidjan</strong>. Avec trois ans d'expérience, je pilote la vision
-                                technique, les choix d'architecture et la livraison — du besoin à la mise en production.
+                            <p data-i18n-html="about.p1">
+                                I am <strong>ASSAMOI Félix Jersohn</strong>, <strong>Tech Lead</strong> and full-stack developer, based in <strong>Bucharest, Romania</strong>. With three years of experience, I lead delivery of business applications — architecture, team coordination and production.
                             </p>
-                            <p>
-                                Ma stack s'est élargie avec les projets : <strong>JavaScript / TypeScript</strong>,
-                                <strong>Node.js</strong>, <strong>Next.js</strong>, <strong>React</strong>,
-                                <strong>PHP / Laravel</strong>, <strong>Python</strong>, automatisation avec
-                                <strong>n8n</strong> (et intégrations IA), APIs REST, <strong>Supabase</strong>,
-                                <strong>PostgreSQL / MySQL</strong>,
-                                <strong>Docker</strong>, CI/CD (<strong>GitLab CI</strong>, <strong>GitHub Actions</strong>,
-                                <strong>Jenkins</strong>) et cloud <strong>AWS</strong>. Chez ODACE CONSULTING, j'encadre et livre
-                                notamment une GED intelligente, un recrutement automatisé et des plateformes multi-acteurs.
+                            <p data-i18n-html="about.p2">
+                                I currently work with <strong>ODACE Consulting</strong> in Côte d’Ivoire. I led a team of six developers and shipped SaaS, ERP, CRM, invoicing and automation products. My stack includes <strong>JavaScript / TypeScript</strong>, <strong>React</strong>, <strong>Next.js</strong>, <strong>NestJS</strong>, <strong>Node.js</strong>, <strong>Laravel</strong>, <strong>PostgreSQL / MySQL</strong>, <strong>Supabase</strong>, <strong>Docker</strong>, <strong>Kubernetes</strong>, <strong>Terraform</strong>, <strong>AWS</strong> and <strong>n8n</strong>.
                             </p>
-                            <p>
-                                Ce qui m'anime : digitaliser ce qui fait perdre du temps, choisir la bonne techno
-                                pour le besoin, et livrer du code maintenable — avec rigueur et esprit d'équipe.
+                            <p data-i18n-html="about.p3">
+                                I am also pursuing a <strong>Master’s in Computer Science</strong> at the University of Bucharest and advanced DevOps training with D-Click. I care about maintainable code, clear handover and choosing the right tool for the need.
                             </p>
                         </div>
 
                         <div class="about-meta reveal">
                             <div class="about-meta-item">
-                                <span>Localisation</span>
-                                <span>Abidjan, Côte d'Ivoire</span>
+                                <span data-i18n="about.location">Location</span>
+                                <span data-i18n="about.locationVal">Bucharest, Romania</span>
                             </div>
                             <div class="about-meta-item">
-                                <span>Focus</span>
-                                <span>Lead Tech · Automatisation · Cloud</span>
+                                <span data-i18n="about.focus">Focus</span>
+                                <span data-i18n="about.focusVal">Tech Lead · Full-Stack · DevOps</span>
                             </div>
                             <div class="about-meta-item">
-                                <span>Langues</span>
-                                <span>Français · Anglais (B1.2)</span>
+                                <span data-i18n="about.langs">Languages</span>
+                                <span data-i18n="about.langsVal">French (native) · English (B1) · Romanian (A1)</span>
                             </div>
                             <div class="about-meta-item">
-                                <span>Disponibilité</span>
-                                <span>Ouvert aux opportunités</span>
+                                <span data-i18n="about.avail">Availability</span>
+                                <span data-i18n="about.availVal">Open to opportunities</span>
                             </div>
                         </div>
 
                         <div class="social-links reveal">
-                            <a href="https://github.com/Jersohn" target="_blank" rel="noopener noreferrer" class="btn">GitHub</a>
-                            <a href="https://www.linkedin.com/in/felix-jersohn-assamoi" target="_blank" rel="noopener noreferrer" class="btn">LinkedIn</a>
-                            <a href="../doc/cv.pdf" download="CV_Jersohn_Assamoi.pdf" class="btn btn-filled">Télécharger mon CV</a>
+                            <a href="https://github.com/Jersohn" target="_blank" rel="noopener noreferrer" class="btn" data-i18n="about.github">GitHub</a>
+                            <a href="https://www.linkedin.com/in/felix-jersohn-assamoi" target="_blank" rel="noopener noreferrer" class="btn" data-i18n="about.linkedin">LinkedIn</a>
+                            <a href="../doc/cv.pdf" download="CV_Jersohn_Assamoi.pdf" class="btn btn-filled" data-i18n="about.download">Download my CV</a>
                         </div>
                     </div>
                 </div>
 
                 <div class="timeline">
-                    <span class="section-kicker reveal">Parcours</span>
+                    <span class="section-kicker reveal" data-i18n="about.expKicker">Career</span>
                     <div class="section-title reveal">
-                        <h2>Expérience récente</h2>
+                        <h2 data-i18n="about.expTitle">Recent experience</h2>
                     </div>
                     <ul class="timeline-list">
                         <li class="timeline-item reveal">
-                            <time>09/2025 — Aujourd'hui</time>
-                            <h3>Lead Tech — ODACE CONSULTING</h3>
-                            <p class="place">Côte d'Ivoire</p>
-                            <p>
-                                Pilotage technique des projets : architecture, stack et qualité de livraison.
-                                Conception d'une GED intelligente automatisée avec n8n, système de recrutement
-                                automatisé et IHM React pour la gestion des candidatures. Refonte du site corporate
-                                (migration WordPress vers infrastructure interne).
+                            <time data-i18n="about.job1Date">Jun 2026 — Present</time>
+                            <h3 data-i18n="about.job1Title">Tech Lead — ODACE Consulting</h3>
+                            <p class="place" data-i18n="about.job1Place">Côte d’Ivoire</p>
+                            <p data-i18n="about.job1Desc">
+                                Led technical delivery and coordinated a team of six developers. Shipped HAKUNA MATATA (project and capacity tracking), Monbara OS (certified e-invoicing with the DGI FNE API) and SONAPIE ERP (real-estate assets and property tax), including imports, deployment and handover documentation.
                             </p>
                         </li>
                         <li class="timeline-item reveal reveal-delay-1">
-                            <time>01/2024 — 06/2025</time>
-                            <h3>Développeur web &amp; DevOps Junior — Perfect Software And Training</h3>
-                            <p class="place">Tunisie</p>
-                            <p>
-                                Application complète de gestion scolaire avec Laravel, intégration d'API tierces,
-                                optimisation des performances, pipelines CI/CD GitLab et déploiement cloud AWS.
+                            <time data-i18n="about.job2Date">Sep 2025 — May 2026</time>
+                            <h3 data-i18n="about.job2Title">Full-Stack Developer — ODACE Consulting</h3>
+                            <p class="place" data-i18n="about.job2Place">Côte d’Ivoire</p>
+                            <p data-i18n="about.job2Desc">
+                                Built a multi-tenant CRM, the Yemalo transport interface, Recrute IA, automated document management and Compta IA. Deployed Odoo Community for accounting, sales and inventory, then trained users.
                             </p>
                         </li>
                         <li class="timeline-item reveal reveal-delay-2">
-                            <time>2022 — 2023</time>
-                            <h3>Développeur Web Freelance — BestVisuel</h3>
-                            <p class="place">Tunisie</p>
-                            <p>
-                                Site dynamique pour une entreprise de modélisation 3D, avec WordPress et Elementor Pro :
-                                mise en valeur du portfolio et expérience visuelle soignée.
+                            <time data-i18n="about.job3Date">Jan 2024 — Jun 2025</time>
+                            <h3 data-i18n="about.job3Title">Web Developer, then DevOps — Perfect Web Technologies</h3>
+                            <p class="place" data-i18n="about.job3Place">Tunis, Tunisia</p>
+                            <p data-i18n="about.job3Desc">
+                                Developed a higher-education management app with Laravel and FullCalendar. Automated delivery with Jenkins, Terraform, AWS, Docker, Kubernetes, Prometheus and Grafana.
                             </p>
+                        </li>
+                        <li class="timeline-item reveal reveal-delay-3">
+                            <time data-i18n="about.job4Date">2022 — 2023</time>
+                            <h3 data-i18n="about.job4Title">Freelance Web Developer — BestVisuel</h3>
+                            <p class="place" data-i18n="about.job4Place">Tunisia</p>
+                            <p data-i18n="about.job4Desc">
+                                Designed and delivered a showcase website for a 3D modelling company with WordPress and Elementor Pro.
+                            </p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="timeline about-education">
+                    <span class="section-kicker reveal" data-i18n="about.eduKicker">Studies</span>
+                    <div class="section-title reveal">
+                        <h2 data-i18n="about.eduTitle">Education &amp; training</h2>
+                    </div>
+                    <ul class="timeline-list">
+                        <li class="timeline-item reveal">
+                            <time data-i18n="about.edu1Date">Since Sep 2026</time>
+                            <h3 data-i18n="about.edu1Title">Master’s in Computer Science (in progress)</h3>
+                            <p class="place" data-i18n="about.edu1Place">University of Bucharest</p>
+                            <p data-i18n="about.edu1Desc">Graduate studies in computer science, started in Bucharest.</p>
+                        </li>
+                        <li class="timeline-item reveal reveal-delay-1">
+                            <time data-i18n="about.edu2Date">Since Dec 2026</time>
+                            <h3 data-i18n="about.edu2Title">Advanced DevOps training (in progress)</h3>
+                            <p class="place" data-i18n="about.edu2Place">D-Click</p>
+                            <p data-i18n="about.edu2Desc">Advanced practice in deployment, infrastructure and operations.</p>
+                        </li>
+                        <li class="timeline-item reveal reveal-delay-2">
+                            <time data-i18n="about.edu3Date">2024 — 2025</time>
+                            <h3 data-i18n="about.edu3Title">Master 1 in Information Systems Development</h3>
+                            <p class="place" data-i18n="about.edu3Place">École Polytechnique Méditerranéenne de Tunis</p>
+                            <p data-i18n="about.edu3Desc">Specialisation in information systems design and development.</p>
+                        </li>
+                        <li class="timeline-item reveal reveal-delay-3">
+                            <time data-i18n="about.edu4Date">2021 — 2024</time>
+                            <h3 data-i18n="about.edu4Title">Applied Bachelor’s in Computer Engineering</h3>
+                            <p class="place" data-i18n="about.edu4Place">École Polytechnique Méditerranéenne de Tunis</p>
+                            <p data-i18n="about.edu4Desc">Undergraduate engineering programme in computer engineering.</p>
                         </li>
                     </ul>
                 </div>
@@ -140,10 +179,12 @@
     </main>
 
     <footer>
-        <p>Conçu et développé par Jersohn Assamoi &copy; 2026</p>
+        <p data-i18n="footer">Designed and developed by Jersohn Assamoi © 2026</p>
     </footer>
 
+    <script src="../i18n.js"></script>
     <script src="../script.js"></script>
+    <script src="../pwa.js"></script>
 </body>
 
 </html>

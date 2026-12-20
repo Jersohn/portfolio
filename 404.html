@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Jersohn Assamoi</title>
+    <script>
+        (function () {
+            var path = location.pathname;
+            var pagesIndex = path.indexOf('/Pages/');
+            var root = pagesIndex !== -1
+                ? path.slice(0, pagesIndex + 1)
+                : path.replace(/\/[^/]*$/, '/');
+            location.replace(root + 'index.html');
+        })();
+    </script>
+</head>
+<body>
+    <p><a href="./index.html">Back to the portfolio</a></p>
+</body>
+</html>

@@ -1,102 +1,86 @@
 <!DOCTYPE html>
-<html lang="fr">
-
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Plateforme Compta IA - ODACE CONSULTING</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#12141a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Jersohn">
+    <link rel="manifest" href="../manifest.json">
+    <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+    <title>Compta IA — Jersohn Assamoi</title>
     <link rel="stylesheet" href="../style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
 </head>
-
 <body>
     <div class="nav-overlay" aria-hidden="true"></div>
     <header>
-        <nav aria-label="Navigation principale">
+        <nav aria-label="Main navigation" data-i18n-aria="nav.main">
             <a href="../index.html" class="logo">JERSOHN<span class="highlight">.</span></a>
             <ul class="nav-links">
-                <li><a href="../index.html">Accueil</a></li>
-                <li><a href="apropos.html">À propos</a></li>
-                <li><a href="projets.html">Projets</a></li>
-                <li><a href="cv.html">CV</a></li>
-                <li><a href="contact.html" class="btn btn-filled">Contact</a></li>
+                <li><a href="../index.html" data-i18n="nav.home">Home</a></li>
+                <li><a href="apropos.html" data-i18n="nav.about">About</a></li>
+                <li><a href="projets.html" data-i18n="nav.projects">Projects</a></li>
+                <li><a href="cv.html" data-i18n="nav.cv">CV</a></li>
+                <li><a href="contact.html" class="btn btn-filled" data-i18n="nav.contact">Contact</a></li>
             </ul>
-            <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><div class="line1"></div><div class="line2"></div><div class="line3"></div></button>
+            <div class="nav-end">
+                <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="nav.lang">
+                    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+                    <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+                    <button type="button" data-lang="ro" aria-pressed="false">RO</button>
+                </div>
+                <button class="burger" type="button" aria-label="Open menu" data-i18n-aria="nav.open" aria-expanded="false"><div class="line1"></div><div class="line2"></div><div class="line3"></div></button>
+            </div>
         </nav>
     </header>
-
     <main>
         <section class="project-detail">
-            <!-- Navigation Back -->
-            <a href="projets.html" class="back-btn"><i class="fas fa-arrow-left"></i> Retour aux projets</a>
-
+            <a href="projets.html" class="back-btn" data-i18n="project.back">Back to projects</a>
             <div class="project-container">
                 <div class="confidential-placeholder">
                     <div class="confidential-icon">🔒</div>
-                    <h3>Interface Confidentielle</h3>
-                    <p class="confidential-text">
-                        Ce projet pour ODACE CONSULTING est soumis à une clause de confidentialité stricte. Les
-                        interfaces de gestion comptable et d'administration ne peuvent être divulguées.
-                    </p>
+                    <h3 data-i18n="project.confidential">Confidential interface</h3>
+                    <p class="confidential-text" data-i18n="project.confidentialText">This project was delivered for a client. Interfaces are covered by confidentiality and cannot be shown publicly.</p>
                 </div>
-
                 <div class="project-info">
-                    <h1 class="project-title">Plateforme Compta IA (Multi-acteurs)</h1>
-
+                    <h1 class="project-title" data-i18n="detail.compta.title">Compta IA</h1>
                     <div class="project-meta">
-                        <span class="project-category">SaaS / Finance Tech</span>
-                        <span class="project-date">Septembre 2025 - Présent</span>
+                        <span class="project-category" data-i18n="detail.compta.category">SaaS / Accounting</span>
+                        <span class="project-date" data-i18n="detail.compta.date">Sep 2025 — May 2026</span>
                     </div>
-
-                    <p class="project-description" style="color: var(--text-secondary); margin-bottom: 30px;">
-                        Conception et développement d'une plateforme comptable multi-utilisateurs sécurisée.
-                        Le système gère trois rôles distincts (Administrateur Cabinet, Client, Collaborateur) et
-                        automatise la gestion des espaces de stockage et des flux documentaires comptables.
-                    </p>
-
+                    <p class="project-description" data-i18n="detail.compta.desc">Accounting document platform for firms, their clients and client staff. I designed role-based access, isolated NAS storage per client, approval workflows and activity notifications.</p>
                     <div class="project-features">
-                        <h3>Fonctionnalités clés :</h3>
-                        <ul style="list-style-type: none; margin-top: 15px;">
-                            <li style="margin-bottom: 10px; display: flex; align-items: center;"><span
-                                    style="color: var(--accent); margin-right: 10px;">▹</span> Architecture Multi-tenant
-                                (Admin, Client, Collab)</li>
-                            <li style="margin-bottom: 10px; display: flex; align-items: center;"><span
-                                    style="color: var(--accent); margin-right: 10px;">▹</span> Allocation dynamique
-                                d'espaces NAS par client</li>
-                            <li style="margin-bottom: 10px; display: flex; align-items: center;"><span
-                                    style="color: var(--accent); margin-right: 10px;">▹</span> Authentification
-                                sécurisée JWT</li>
-                            <li style="margin-bottom: 10px; display: flex; align-items: center;"><span
-                                    style="color: var(--accent); margin-right: 10px;">▹</span> Système de notification
-                                temps réel</li>
+                        <h3 data-i18n="project.features">Key contributions</h3>
+                        <ul class="features-list">
+                            <li data-i18n="detail.compta.f1">Roles for firms, clients and staff</li>
+                            <li data-i18n="detail.compta.f2">Isolated NAS storage per client</li>
+                            <li data-i18n="detail.compta.f3">Approval workflows</li>
+                            <li data-i18n="detail.compta.f4">Activity notifications and JWT auth</li>
                         </ul>
                     </div>
-
-                    <div class="tech-stack" style="margin-top: 40px;">
-                        <h3>Stack Technique :</h3>
-                        <div class="tags">
-                            <span>React</span>
-                            <span>n8n</span>
-                            <span>PostgreSQL</span>
-                            <span>Docker</span>
-                            <span>NAS Storage</span>
-                            <span>JWT</span>
+                    <div class="tech-stack">
+                        <h3 data-i18n="project.tech">Technologies</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">n8n</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">JWT</span>
+                            <span class="tech-tag">NAS</span>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
     </main>
-
-    <footer>
-        <p>Conçu et développé par Jersohn Assamoi &copy; 2026</p>
-    </footer>
-
+    <footer><p data-i18n="footer">Designed and developed by Jersohn Assamoi © 2026</p></footer>
+    <script src="../i18n.js"></script>
     <script src="../script.js"></script>
+    <script src="../pwa.js"></script>
 </body>
-
 </html>
